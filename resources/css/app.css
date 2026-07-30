@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "../fontawesome-free/css/all.min.css";
+
+/* navbar */
+.active{
+    background-color: #27AE60;
+    color: white;
+}
+.active-second{
+    color: #27AE60;
+}
+.active1{
+  background-color: #27AE60;
+    color: white;  
+}
+/* end nav bar */
+.active-front{
+    color: white;
+    background-color: #27AE60;
+    border-radius: 12px;
+}

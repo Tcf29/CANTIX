@@ -1,0 +1,31 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('repas_jours', function (Blueprint $table) {
+            $table->id();
+            $table->unsignedBigInteger("id_menu");
+            $table->foreign("id_menu")->references("id")->on("menus");
+            $table->integer("nbre_plats_jour");
+            $table->string("code_reference");
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('repas_jours');
+    }
+};
